@@ -13,4 +13,4 @@ Intended website: https://muhammad-siddique-research.github.io/
 
 ## Maintenance
 
-Edit `index.html` in GitHub and commit to `main`. It contains HTML, responsive CSS and a client-side project filter; no paid service, external scripts or build tools are needed. Keep empirical, simulated and proposed work clearly distinguished. Do not publish private datasets, confidential CV details or private manuscripts. Update the Ed.D. status after official conferral. Add an ORCID link only after confirming the identifier. Check profile links and evidence status before adding projects.
+Edit `index.html` in GitHub and commit to `main`. It contains HTML, responsive CSS and a client-side project filter. Keep empirical, and proposed work clearly distinguished. Do not publish private datasets, confidential CV details or private manuscripts. Add an ORCID link only after confirming the identifier.
